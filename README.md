@@ -5,32 +5,32 @@
 <br/>
 
 <a href="https://github.com/Gxyenn/Kyora-app/releases/latest">
-  <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=20&pause=1300&color=C4B5FD&center=true&vCenter=true&width=760&height=46&lines=Stream+anime+sub+Indo;Ringan.+Tenang.+Rapi.;Nonton+langsung+di+dalam+aplikasi" alt="Kyora" />
+  <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=20&pause=1300&color=93C5FD&center=true&vCenter=true&width=760&height=46&lines=Stream+anime+sub+Indo;Ringan.+Tenang.+Rapi.;Banner+dan+profil+kustom;Chat+dan+komentar+seru" alt="Kyora" />
 </a>
 
 <br/>
 
 <a href="https://github.com/Gxyenn/Kyora-app/releases/latest">
-  <img src="https://img.shields.io/github/v/release/Gxyenn/Kyora-app?style=for-the-badge&color=8B5CF6&labelColor=14121B&label=versi" alt="Versi" />
+  <img src="https://img.shields.io/github/v/release/Gxyenn/Kyora-app?style=for-the-badge&color=3B82F6&labelColor=090D16&label=versi" alt="Versi" />
 </a>
 <a href="https://github.com/Gxyenn/Kyora-app/releases">
-  <img src="https://img.shields.io/github/downloads/Gxyenn/Kyora-app/total?style=for-the-badge&color=A855F7&labelColor=14121B&label=unduhan" alt="Unduhan" />
+  <img src="https://img.shields.io/github/downloads/Gxyenn/Kyora-app/total?style=for-the-badge&color=60A5FA&labelColor=090D16&label=unduhan" alt="Unduhan" />
 </a>
-<img src="https://img.shields.io/badge/Android-8.0%2B-14121B?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
+<img src="https://img.shields.io/badge/Android-8.0%2B-090D16?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
 <a href="LICENSE">
-  <img src="https://img.shields.io/badge/Lisensi-MIT-14121B?style=for-the-badge&color=2B2738" alt="Lisensi" />
+  <img src="https://img.shields.io/badge/Lisensi-MIT-090D16?style=for-the-badge&color=121A2B" alt="Lisensi" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Gxyenn/Kyora-app/releases/latest">
-  <img src="https://img.shields.io/badge/UNDUH_APK-8B5CF6?style=for-the-badge&labelColor=14121B&logo=android&logoColor=FFFFFF" alt="Unduh APK" />
+  <img src="https://img.shields.io/badge/UNDUH_APK-3B82F6?style=for-the-badge&labelColor=090D16&logo=android&logoColor=FFFFFF" alt="Unduh APK" />
 </a>
 <a href="https://github.com/Gxyenn/Kyora-app/releases">
-  <img src="https://img.shields.io/badge/CATATAN_RILIS-2B2738?style=for-the-badge&labelColor=14121B&logo=github&logoColor=C4B5FD" alt="Catatan rilis" />
+  <img src="https://img.shields.io/badge/CATATAN_RILIS-121A2B?style=for-the-badge&labelColor=090D16&logo=github&logoColor=93C5FD" alt="Catatan rilis" />
 </a>
 <a href="https://github.com/Gxyenn/Kyora-app/issues">
-  <img src="https://img.shields.io/badge/LAPOR_MASALAH-2B2738?style=for-the-badge&labelColor=14121B&logo=github&logoColor=C4B5FD" alt="Laporkan masalah" />
+  <img src="https://img.shields.io/badge/LAPOR_MASALAH-121A2B?style=for-the-badge&labelColor=090D16&logo=github&logoColor=93C5FD" alt="Laporkan masalah" />
 </a>
 
 </div>
@@ -40,8 +40,9 @@
 <div align="center">
 
 **Kyora** adalah aplikasi **stream anime sub Indo** untuk Android — ringan, cepat, dan rapi.
-Nonton anime *ongoing* sampai *completed*, cek **jadwal rilis anime**, simpan **koleksi**, dan
-bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan yang menutupi tayangan.
+Nonton anime *ongoing* sampai *completed*, cek **jadwal rilis anime**, simpan **koleksi**,
+ngobrol di **chat global**, dan bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan
+yang menutupi tayangan.
 
 </div>
 
@@ -117,7 +118,14 @@ bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan yang menutupi tay
 
 **Komentar**
 
-<sub>Diskusi di tiap episode, balasan bertingkat, dan komentar Developer yang disematkan.</sub>
+<sub>Diskusi di tiap episode dengan balasan bertingkat dan ID publik di tiap pesan. Kata kasar disaring otomatis supaya ruang bicaranya tetap sehat.</sub>
+
+</td>
+<td valign="top" align="center">
+
+**Chat Global**
+
+<sub>Satu ruang obrolan untuk semua penonton: ngobrol santai, kirim foto, dan mencari pengguna lain lewat ID atau username.</sub>
 
 </td>
 <td valign="top" align="center">
@@ -127,20 +135,13 @@ bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan yang menutupi tay
 <sub>Unduh langsung dari berkas yang diputar, dipisah per kualitas, dengan konfirmasi lebih dulu.</sub>
 
 </td>
-<td valign="top" align="center">
-
-**Pembaruan mandiri**
-
-<sub>Versi baru ditawarkan, diunduh, lalu dibuka pemasangnya sendiri. Tinggal tekan Pasang.</sub>
-
-</td>
 </tr>
 <tr>
 <td valign="top" align="center">
 
-**Profil**
+**Profil kustom**
 
-<sub>Ganti foto atau pilih ikon profil, ubah nama tampilan, dan simpan perubahannya dari satu halaman.</sub>
+<sub>Pasang <b>banner GIF atau MP4</b> di kartu profilmu — atur ukuran, posisi, dan blur-nya. Foto profil dan ikon diatur dari popup yang sama, dan banner tampil juga untuk pengunjung profil.</sub>
 
 </td>
 <td valign="top" align="center">
@@ -152,9 +153,9 @@ bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan yang menutupi tay
 </td>
 <td valign="top" align="center">
 
-**Riwayat & lanjut tonton**
+**Pembaruan mandiri**
 
-<sub>Lanjutkan tontonan dari posisi terakhir; ketuk riwayat untuk langsung masuk ke layar Tonton.</sub>
+<sub>Versi baru ditawarkan, diunduh, lalu dibuka pemasangnya sendiri. Tinggal tekan Pasang.</sub>
 
 </td>
 </tr>
@@ -192,15 +193,15 @@ bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan yang menutupi tay
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="https://img.shields.io/badge/1-8B5CF6?style=for-the-badge&labelColor=14121B" alt="1" /><br/>
+<img src="https://img.shields.io/badge/1-3B82F6?style=for-the-badge&labelColor=090D16" alt="1" /><br/>
 <sub><b>Unduh</b> APK terbaru dari halaman Releases.</sub>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://img.shields.io/badge/2-8B5CF6?style=for-the-badge&labelColor=14121B" alt="2" /><br/>
+<img src="https://img.shields.io/badge/2-3B82F6?style=for-the-badge&labelColor=090D16" alt="2" /><br/>
 <sub>Buka berkasnya, lalu <b>izinkan pemasangan</b> dari sumber ini bila diminta.</sub>
 </td>
 <td width="33%" valign="top" align="center">
-<img src="https://img.shields.io/badge/3-8B5CF6?style=for-the-badge&labelColor=14121B" alt="3" /><br/>
+<img src="https://img.shields.io/badge/3-3B82F6?style=for-the-badge&labelColor=090D16" alt="3" /><br/>
 <sub>Kalau ada versi lama, <b>hapus dulu</b> — tanda tangannya berbeda.</sub>
 </td>
 </tr>
@@ -219,7 +220,7 @@ bahas tiap episode lewat **komentar**. Gratis, dan tanpa iklan yang menutupi tay
 |:--|:--|
 | **Android** | 8.0 (API 26) atau lebih baru |
 | **Ruang** | sekitar 4 MB |
-| **Akun** | Google — hanya untuk koleksi dan komentar |
+| **Akun** | Google — hanya untuk koleksi, komentar, dan chat |
 | **Izin** | Internet, dan izin pemasangan paket untuk pembaruan mandiri |
 
 </div>
@@ -246,7 +247,7 @@ izinnya sekali, lalu pemasangan berjalan normal.
 <br/>
 
 Bisa untuk menonton dan menjelajah katalog. Login dibutuhkan untuk menyimpan koleksi, menyimpan
-riwayat, dan ikut berkomentar.
+riwayat, ikut berkomentar, dan masuk ke chat global.
 
 </details>
 
@@ -255,6 +256,15 @@ riwayat, dan ikut berkomentar.
 <br/>
 
 Masuk dengan akun yang sama, lalu buka **Profil → Sinkronkan ulang data akun**.
+
+</details>
+
+<details>
+<summary><b>Banner GIF/MP4 di profil tidak beranimasi?</b></summary>
+<br/>
+
+Banner beranimasi diputar dalam keadaan senyap (muted loop) supaya ringan, dengan batas ukuran
+berkas 10 MB. Pastikan berkasnya GIF atau MP4 dan diunggah dari popup banner di kartu profil.
 
 </details>
 
@@ -279,11 +289,11 @@ yang disediakan penyedia katalog;<br/>tidak ada konten yang di-host di repositor
 <br/><br/>
 
 <a href="https://github.com/Gxyenn/Kyora-app/releases/latest">
-  <img src="https://img.shields.io/badge/UNDUH_KYORA-8B5CF6?style=for-the-badge&labelColor=14121B&logo=android&logoColor=FFFFFF" alt="Unduh Kyora" />
+  <img src="https://img.shields.io/badge/UNDUH_KYORA-3B82F6?style=for-the-badge&labelColor=090D16&logo=android&logoColor=FFFFFF" alt="Unduh Kyora" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:A855F7&height=110&section=footer&fontColor=C4B5FD" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:60A5FA&height=110&section=footer&fontColor=93C5FD" width="100%" alt="" />
 
 </div>
